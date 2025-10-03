@@ -1,4 +1,4 @@
-// File: C:\Users\kk331\Downloads\MoveiHub-main\MoveiHub-main\app\page.js
+// File: C:\Users\kk331\OneDrive\Pictures\Desktop\Frontent Projects\MoveiHub-main\app\page.js
 import * as entry from '../../../app/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
